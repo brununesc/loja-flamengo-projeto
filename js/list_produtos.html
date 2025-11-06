@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Listagem de Produtos - Loja Flamengo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    .navbar { background-color: #c00000 !important; }
+    .navbar-brand, .nav-link { color: white !important; font-weight: bold; }
+    footer { background-color: #c00000; color: white; padding: 8px 0; text-align: center; }
+    .btn-flamengo { background-color: #c00000; color: white; }
+    .btn-flamengo:hover { background-color: #a00000; }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Administração - Loja Flamengo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav me-auto">
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Usuários</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="list_usuario.html">Listagem de Usuários</a></li>
+            <li><a class="dropdown-item" href="cad_usuario.html">Cadastro de Usuários</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Produtos</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="list_produtos.html">Listagem de Produtos</a></li>
+            <li><a class="dropdown-item" href="cad_produtos.html">Cadastro de Produtos</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+      <a class="btn btn-dark ms-2" href="login.html">SAIR</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container mt-4">
+  <h2>Listagem de Produtos</h2>
+  <hr />
+
+  <div class="row mb-3">
+    <div class="col-md-6">
+      <input type="text" id="campoBusca" class="form-control" placeholder="Buscar produto..." onkeyup="buscar()">
+    </div>
+  </div>
+
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Produto</th>
+        <th>Categoria</th>
+        <th>Preço</th>
+        <th>Qtd</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="listaProdutos"></tbody>
+  </table>
+
+</main>
+
+<footer class="mt-4">
+  Sistema desenvolvido para: Loja Oficial do Flamengo • 2025
+</footer>
+
+<script src="js/produtos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
